@@ -44,12 +44,12 @@ Understand "læg [other things] in/indeni/i [something]" as inserting it into.
 Understand "læg [other things] på/ovenpå [something]" as putting it on.
 Understand "læg ned [things preferably held]" or "læg [things preferably held] ned" as dropping.
 
-Understand "sæt [other things] in/inside/into [something]" as inserting it into.
+Understand "sæt [other things] ind/indeni/i [something]" as inserting it into.
 Understand "læg [other things] på/ovenpå [something]" as putting it on.
 Understand "læg ned [things preferably held]" or "læg [things preferably held] ned" as dropping.
 
 Understand "smid [things preferably held]" as dropping.
-Understand "smid [other things] in/into/down [something]" as inserting it into.
+Understand "smid [other things] ind/indeni/i/ned [something]" as inserting it into.
 Understand "smid [other things] on/onto [something]" as putting it on.
 Understand "smid [something preferably held] at/against [something]" as throwing it at.
 Understand the commands "kast" and "slip" and "tab" as "smid".
